@@ -1,3 +1,5 @@
+* [Wiadomosci_31.12.2026.txt](/transcriptions_txt/Wiadomosci_31.12.2026.txt)
+* [Wiadomosci_31.12.2026.srt](/transcriptions_srt/Wiadomosci_31.12.2026.srt)
 * [Wiadomosci_30.12.2026.txt](/transcriptions_txt/Wiadomosci_30.12.2026.txt)
 * [Wiadomosci_30.12.2026.srt](/transcriptions_srt/Wiadomosci_30.12.2026.srt)
 * [Wiadomosci_29.12.2026.txt](/transcriptions_txt/Wiadomosci_29.12.2026.txt)
